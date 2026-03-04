@@ -1,0 +1,15 @@
+To complete the website setup, please add the following images to your images folder:
+
+1. hero-kurti.jpg - A high-quality image of a model wearing a designer kurti (suggested size: 1920x1080px)
+2. kurti-1.jpg - A front view of a casual cotton kurti (suggested size: 800x1200px)
+3. kurti-2.jpg - An embroidered party wear kurti (suggested size: 800x1200px)
+4. kurti-3.jpg - A printed daily wear kurti (suggested size: 800x1200px)
+5. kurti-4.jpg - A designer palazzo kurti set (suggested size: 800x1200px)
+
+For best results:
+- Use high-quality images
+- Maintain consistent image dimensions
+- Optimize images for web (compress them to reduce file size)
+- Use well-lit photos with clear product visibility
+- Include a mix of casual and formal kurtis
+- Show different styles, patterns, and colors

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Fashion Art</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">Fashion Art</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="shop">
+    <h2>Our Collection</h2>
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="kurti">Kurtis</button>
+      <button class="filter-btn" data-category="dress">Dresses</button>
+      <button class="filter-btn" data-category="gown">Gowns</button>
+    </div>
+
+    <div class="product-grid">
+      <!-- Kurti Section -->
+      <div class="product" data-category="kurti">
+        <img src="images/kurti-1.jpg" alt="Casual Cotton Kurti">
+        <h3>Casual Cotton Kurti</h3>
+      </div>
+      <div class="product" data-category="kurti">
+        <img src="images/kurti-2.jpg" alt="Embroidered Party Kurti">
+        <h3>Embroidered Party Kurti</h3>
+      </div>
+      <div class="product" data-category="kurti">
+        <img src="images/kurti-3.jpg" alt="Printed Daily Wear Kurti">
+        <h3>Printed Daily Wear Kurti</h3>
+      </div>
+      <div class="product" data-category="kurti">
+        <img src="images/kurti-4.jpg" alt="Designer Palazzo Kurti Set">
+        <h3>Designer Palazzo Kurti Set</h3>
+      </div>
+
+      <!-- Dress Coming Soon Section -->
+      <div class="product" data-category="dress">
+        <div class="coming-soon-wrapper">
+          <div class="sparkle"></div>
+          <div class="coming-soon-content">
+            <div class="coming-soon-title">Designer Dresses</div>
+            <p class="coming-soon-text">Exciting collection coming soon!</p>
+            <button class="notify-btn" onclick="notifyMe('dress')">Notify Me</button>
+          </div>
+        </div>
+        <h3>Designer Dresses Collection</h3>
+      </div>
+
+      <!-- Gown Coming Soon Section -->
+      <div class="product" data-category="gown">
+        <div class="coming-soon-wrapper">
+          <div class="sparkle"></div>
+          <div class="coming-soon-content">
+            <div class="coming-soon-title">Elegant Gowns</div>
+            <p class="coming-soon-text">Premium collection launching soon!</p>
+            <button class="notify-btn" onclick="notifyMe('gown')">Notify Me</button>
+          </div>
+        </div>
+        <h3>Premium Gowns Collection</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Fashion art</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Fashion Art</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 class="logo">Fashion Art</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <div id="successMessage" style="display: none; background-color: #d4edda; color: #155724; padding: 15px; margin-bottom: 20px; border-radius: 5px; text-align: center;">
+      <h3>Thank You!</h3>
+      <p>Your message has been sent successfully. We'll get back to you soon.</p>
+      <button onclick="window.location.href='index.html'" class="btn" style="margin-top: 15px;">Return to Homepage</button>
+    </div>
+    <form id="contactForm" action="https://formsubmit.co/sagunfashion475@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Contact Form Submission - Fashion Art">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_success_url" value="https://faishon-art.netlify.app/success.html">
+      
+      <input type="text" name="name" id="name" placeholder="Your Name" required>
+      <input type="email" name="email" id="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" id="phone" placeholder="Your Phone Number" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number" required>
+      <textarea name="message" id="message" placeholder="Message" rows="4" required></textarea>
+      <div id="formStatus"></div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Fashion Art</p>
+  </footer>
+</body>
+</html>
